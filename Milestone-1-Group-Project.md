@@ -120,7 +120,9 @@ Create a webpage for a fictitious company that includes an activity that creates
 >     - [ ] Validation must include meaningful error messages for invalid values.
 >
 
-**Product**: Generates two tables.
+> [!NOTE]
+>
+> **Design:** No specified standards. Make it look good.
 
 > [!IMPORTANT]
 >
