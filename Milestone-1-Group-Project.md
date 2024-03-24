@@ -30,9 +30,14 @@ Create a webpage for a fictitious company that includes an activity that creates
 >   
 >   </details>
 > 
-> - [ ] A Color Coordinate Generation page<br><br>
->   See section below
-> 
+> - [ ] A Color Coordinate Generation page 
+>   <details><summary>More info</summary> 
+>   
+>   - [ ] Upper table 
+>   - [ ] Lower table 
+>   - [ ] Print view
+>   
+>   </details>
 
 ---
 
@@ -47,6 +52,20 @@ Create a webpage for a fictitious company that includes an activity that creates
 > [!NOTE]
 >
 > **Color contrastor checker**: [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
+---
+## Home page
+
+> [!NOTE]
+>
+> **Design**: Looks sleek, no white on black unless it is on hover, dropdown, or a text field. Don't use entire width, but use most of it.
+
+> [!IMPORTANT]
+>
+> - [ ] Company Name 
+> - [ ] Company Logo
+>     - [ ] Looks good in greyscale
+
 
 ---
 
