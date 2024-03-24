@@ -112,9 +112,9 @@ Create a webpage for a fictitious company that includes an activity that creates
 > - [ ] Opens **separate page** for user (not a print menu)
 > - [ ] Retains selected dimensions/values
 > - [ ] Should print on one page of 8.5" x 11" paper in portrait mode
->    - Split to two pages if too large. One table on each.
+>    - [ ] Split to two pages if too large. One table on each.
 > - [ ] Should render in greyscale
-> - [ ] Include a greyscale logo and company name as a header
+>    - [ ] Include a greyscale logo and company name as a header
 > - [ ] Selected color names will appear in drop-down cells, plain text.
 
 ---
