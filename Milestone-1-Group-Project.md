@@ -10,7 +10,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 > **Progressive Work:** The expectation is that you work on the assignment as you learn those topics and do a little bit of work each week.
 
 > [!IMPORTANT]
-> - [ ] A homepage 
+> - [ ] A home page 
 >   <details><summary>More info</summary> 
 >   
 >   - [ ] Modern design
@@ -26,6 +26,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 >   - [ ] Team member names 
 >   - [ ] Team member biographies 
 >   - [ ] Picture or graphic avatar for each team member 
+>   - [ ] Link back to home page
 >   
 >   </details>
 > 
