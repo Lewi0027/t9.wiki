@@ -30,8 +30,8 @@ Create a webpage for a fictitious company that includes an activity that creates
 >   
 >   </details>
 > 
-> - [ ] A Color Coordinate Generation page<br>
->   <summary>See section below</summary>
+> - [ ] A Color Coordinate Generation page<br><br>
+>   See section below
 > 
 
 ---
