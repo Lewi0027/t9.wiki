@@ -41,9 +41,8 @@ Create a webpage for a fictitious company that includes an activity that creates
 > [!IMPORTANT]
 >
 > **Requirements**: 
-> * - [ ] *Colors*: Need to have at least 3 unique colors displayed (not including black or white).
-> 
-> * - [ ] *Contrast*: Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7.
+> - [ ] *Colors*: Need to have at least 3 unique colors displayed (not including black or white).
+> - [ ] *Contrast*: Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7.
 
 > [!NOTE]
 >
