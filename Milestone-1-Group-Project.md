@@ -2,21 +2,20 @@
 
 Create a webpage for a fictitious company that includes an activity that creates a "color coordinate" sheet.
 
-
 ---
 
 ## General Requirements
 
 > [!NOTE]
-> **Progressive Work**: The expectation is that you work on the assignment as you learn those topics and do a little bit of work each week.
+> **Progressive Work:** The expectation is that you work on the assignment as you learn those topics and do a little bit of work each week.
 
 > [!IMPORTANT]
-> - [ ] A name and logo
 > - [ ] A homepage 
 >   <details><summary>More info</summary> 
 >   
->   - [ ] Modern design 
->   - [ ] Basic welcome information 
+>   - [ ] Modern design
+>   - [ ] A name and logo
+>   - [ ] Basic welcome information
 >   - [ ] Useful links to other pages 
 >   
 >   </details>
@@ -45,53 +44,91 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 > [!IMPORTANT]
 >
-> **Requirements**: 
-> - [ ] *Colors*: Need to have at least 3 unique colors displayed (not including black or white).
-> - [ ] *Contrast*: Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7.
+> - [ ] *Colors:* Need to have at least 3 unique colors displayed (not including black or white).
+> - [ ] *Contrast:* Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7.
 
 > [!NOTE]
 >
-> **Color contrastor checker**: [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
+> **Color contrastor checker:** [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
 
 ---
 ## Home page
 
 > [!NOTE]
 >
-> **Design**: Looks sleek, no white on black unless it is on hover, dropdown, or a text field. Don't use entire width, but use most of it.
+> **Design:** Looks sleek, no white on black unless it is on hover, dropdown, or a text field. Don't use entire width, but use most of it.
 
 > [!IMPORTANT]
 >
 > - [ ] Company Name 
 > - [ ] Company Logo
 >     - [ ] Looks good in greyscale
+> - [ ] Links to other pages
+>     - [ ] About page
+>     - [ ] Color Coordinate Generation page
 
+---
+
+## About Page
+
+> [!NOTE]
+>
+> **Design**: No specified standards. Make it look good. No black and white background color scheme.
+
+> [!IMPORTANT]
+>
+> - [ ] Team Member Name/Photos
+>   <details><summary>More info</summary> 
+>   
+>   - [ ] Minrui Ji
+>   - [ ] Sagar Kothari
+>   - [ ] Henry Lewis 
+>   - [ ] Ross Pavey
+>   
+>   </details> 
+>
+> - [ ] Team Biographies
+>   <details><summary>More info</summary> 
+>   
+>   - [ ] Minrui Ji
+>   - [ ] Sagar Kothari
+>   - [ ] Henry Lewis 
+>   - [ ] Ross Pavey
+>   
+>   </details> 
+>
+> - [ ] Link back to home page
+>
 
 ---
 
 ## Color Coordinate Generation
 
-> [!IMPORTANT]
->
-> - [ ] **Dynamic**: Page behaves differently if it receives URL parameters.
-> 
-> **Validation**:
-> * - [ ] *Rows and Columns*: Value must be between 1 and 26. `Value = numberOfRCs`
-> * - [ ] *Number of colors*: Value must be between 1 and 10. `Value = numberOfColors`
-
 > [!WARNING]
 >
-> - [ ] Validation must include meaningful error messages for invalid values.
+> - [ ] Page behaves differently if it receives URL parameters.
+> 
+
+**Validation:**
 
 > [!IMPORTANT]
 >
-> **Product**: Generates two tables.
+> - [ ] *Rows and Columns*: Value must be between 1 and 26. `numberOfRCs`
+>     - [ ] Validation must include meaningful error messages for invalid values.
+> - [ ] *Number of colors*: Value must be between 1 and 10. `numberOfColors`
+>     - [ ] Validation must include meaningful error messages for invalid values.
+>
+
+**Product**: Generates two tables.
+
+> [!IMPORTANT]
+>
 > - [ ] *Upper Table*
 >   <details><summary>More info</summary> 
 >    
 >   - [ ] Size: 2 columns by `numberOfColors` rows 
 >   - [ ] Table spans most of the width of the page
->   - [ ] Left column: 20% table width; Right column: 80% table width
+>       - [ ] Left column: 20% table width; Right column: 80% table width
 >   - [ ] No header row on this table
 >   - [ ] Each of the left column cells has a drop-down with 10 color names<br>
 >     - Red<br>
@@ -104,31 +141,26 @@ Create a webpage for a fictitious company that includes an activity that creates
 >     - Brown<br>
 >     - Black<br>
 >     - Teal<br>
->   - [ ] Color drop-downs cannot select same color<br>
+>   - [ ] Color drop-downs cannot select same color
+>       - [ ] Informs user in a non-intrusive manner if they try and select the same color for both columns (not an alert).
 >   - [ ] Color drop-down ordered in an intuitive manner
 >
 > - [ ] *Lower Table*
 >   <details><summary>More info</summary> 
 >   
 >   - [ ] Size: (`numberOfRCs`+ 1) * (`numberOfRCs`+ 1)
->   - [ ] Table is always square
->   - [ ] Individual cells are always square
+>       - [ ] Table is always square
+>       - [ ] Individual cells are always square
 >   - [ ] Upper-leftmost cell is empty
->   - [ ] Top is numbered A-Z starting after empty cell
->   - [ ] Side is numbered 1-26 starting after empty cell
+>       - [ ] Top is numbered A-Z starting after empty cell
+>       - [ ] Side is numbered 1-26 starting after empty cell
 
-> [!WARNING]
->
-> - [ ] Upper table informs user in a non-intrusive manner if they try and select the same color for both columns (not an alert).
-
----
-
-## Printable View
+**Printable view:**
 
 > [!IMPORTANT]
 >
 > - [ ] Button at bottom of page for printable view
-> - [ ] Opens **separate page** for user (not a print menu)
+>     - [ ] Opens **separate page** for user (not a print menu)
 > - [ ] Retains selected dimensions/values
 > - [ ] Should print on one page of 8.5" x 11" paper in portrait mode
 >    - [ ] Split to two pages if too large. One table on each.
@@ -161,6 +193,10 @@ Create a webpage for a fictitious company that includes an activity that creates
 - [ ] Print View [10]
 - [ ] Site available on team member's local_html at the specified URL [10]
 
+**Extra Credit**
+
 > [!NOTE]
-> **Extra credit**: Submission of team post-survey [10] <br>
->   - Survey will be available for a few days starting at the due date of this assignment
+> 
+> Survey will be available for a few days starting at the due date of this assignment.
+
+- [ ] Submission of team post-survey [10 extra credit]<br>
