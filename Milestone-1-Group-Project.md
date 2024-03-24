@@ -43,14 +43,14 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 ## Accessibility Requirements
 
-> [!IMPORTANT]
->
-> - [ ] *Colors:* Need to have at least 3 unique colors displayed (not including black or white).
-> - [ ] *Contrast:* Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7.
-
 > [!NOTE]
 >
 > **Color contrastor checker:** [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
+> [!IMPORTANT]
+>
+> - [ ] *Colors:* Need to have at least 3 unique colors displayed (not including black or white)
+> - [ ] *Contrast:* Colors chosen for displaying text or acting as a separator between two elements have a contrast value of AT LEAST 7
 
 ---
 ## Home page
@@ -107,17 +107,17 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 > [!WARNING]
 >
-> - [ ] Page behaves differently if it receives URL parameters.
+> - [ ] Page behaves differently if it receives URL parameters
 > 
 
 **Validation:**
 
 > [!IMPORTANT]
 >
-> - [ ] *Rows and Columns*: Value must be between 1 and 26. `numberOfRCs`
->     - [ ] Validation must include meaningful error messages for invalid values.
-> - [ ] *Number of colors*: Value must be between 1 and 10. `numberOfColors`
->     - [ ] Validation must include meaningful error messages for invalid values.
+> - [ ] *Rows and Columns*: Value must be between 1 and 26 `numberOfRCs`
+>     - [ ] Validation must include meaningful error messages for invalid values
+> - [ ] *Number of colors*: Value must be between 1 and 10 `numberOfColors`
+>     - [ ] Validation must include meaningful error messages for invalid values
 >
 
 > [!NOTE]
@@ -145,7 +145,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 >     - Black<br>
 >     - Teal<br>
 >   - [ ] Color drop-downs cannot select same color
->       - [ ] Informs user in a non-intrusive manner if they try and select the same color for both columns (not an alert).
+>       - [ ] Informs user in a non-intrusive manner if they try and select the same color for both columns (not an alert)
 >   - [ ] Color drop-down ordered in an intuitive manner
 >
 > - [ ] *Lower Table*
@@ -166,10 +166,10 @@ Create a webpage for a fictitious company that includes an activity that creates
 >     - [ ] Opens **separate page** for user (not a print menu)
 > - [ ] Retains selected dimensions/values
 > - [ ] Should print on one page of 8.5" x 11" paper in portrait mode
->    - [ ] Split to two pages if too large. One table on each.
+>    - [ ] Split to two pages if too large. One table on each
 > - [ ] Should render in greyscale
 >    - [ ] Include a greyscale logo and company name as a header
-> - [ ] Selected color names will appear in drop-down cells, plain text.
+> - [ ] Selected color names will appear in drop-down cells, plain text
 
 ---
 
