@@ -102,7 +102,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 ---
 
-## Color Coordinate Generation
+## Color Coordinate Generation Page
 
 > [!WARNING]
 >
@@ -172,7 +172,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 ## Submission
 
-> [!IMPORTANT]
+> [!WARNING]
 > Each member of the team must have a hosted version of the project!<br>
 
 > [!NOTE]
