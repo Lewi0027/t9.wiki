@@ -4,7 +4,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 
 ---
 
-## General Requirements
+## Overview
 
 > [!NOTE]
 > **Progressive Work:** The expectation is that you work on the assignment as you learn those topics and do a little bit of work each week.
