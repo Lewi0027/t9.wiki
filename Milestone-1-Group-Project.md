@@ -83,7 +83,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 >   
 >   - [ ] Minrui Ji
 >   - [ ] Sagar Kothari
->   - [ ] Henry Lewis 
+>   - [x] Henry Lewis 
 >   - [ ] Ross Pavey
 >   
 >   </details> 
@@ -93,7 +93,7 @@ Create a webpage for a fictitious company that includes an activity that creates
 >   
 >   - [ ] Minrui Ji
 >   - [ ] Sagar Kothari
->   - [ ] Henry Lewis 
+>   - [x] Henry Lewis 
 >   - [ ] Ross Pavey
 >   
 >   </details> 
